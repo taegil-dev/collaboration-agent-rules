@@ -1,4 +1,32 @@
-# Collaboration Agent Rules
+<div align="center">
+
+<strong style="font-size: 30px">Collaboration Agent Rules</strong>
+
+<div style="display: flex; justify-content: center; gap: 5px;">
+
+<div>
+
+[![herdr](https://img.shields.io/badge/herdr-repo-black?logo=github)](https://github.com/herdrdev/herdr/releases)
+</div>
+
+<div>
+
+[![claude code](https://img.shields.io/badge/claude_code-ai-black?logo=claudecode)](https://claude.com/ko/product/claude-code)
+</div>
+
+<div>
+
+[![codex](https://img.shields.io/badge/codex-ai-black?logo=)](https://chatgpt.com)
+</div>
+
+<div>
+
+[![github copilot](https://img.shields.io/badge/github_copilot-ai-black?logo=githubcopilot)](https://github.com/features/copilot?locale=ko-kr)
+</div>
+
+</div>
+
+</div>
 
 **Herdr CLI를 사용하여 AI Collaboration 및 Orchestration 역할을 수행하게 하는 규칙파일 모음**
 
@@ -19,6 +47,10 @@ curl -fsSL https://raw.githubusercontent.com/taegil-dev/collaboration-agent-rule
 ```
 
 ## 실행
+
+``` bat
+herdr
+```
 
 Herdr에서 총괄 1개와 Worker 2개를 시작하거나 총괄에게 생성하도록 요청한다. Codex, Claude, Copilot의 설치 및 Herdr 지원 여부는 로컬 help로 확인한다. 실제 CLI 문법은 버전마다 다를 수 있다.
 
