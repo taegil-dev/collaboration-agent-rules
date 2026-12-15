@@ -9,13 +9,13 @@
 **WINDOWS**
 
 ``` powershell
-powershell -c "irm https://raw.githubusercontent.com/USERNAME/collaboration-agent-rules/main/install.ps1 | iex"
+powershell -c "irm https://raw.githubusercontent.com/taegil-dev/collaboration-agent-rules/main/install.ps1 | iex"
 ```
 
 **LINUX / WSL / macOS**
 
 ``` Bash
-curl -fsSL https://raw.githubusercontent.com/USERNAME/collaboration-agent-rules/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/taegil-dev/collaboration-agent-rules/main/install.sh | bash
 ```
 
 ## 실행
