@@ -1,4 +1,6 @@
 .agents/sessions/*
+!.agents/sessions/.gitignore
+
 .agents/cache/
 .agents/logs/
 .agents/tmp/
