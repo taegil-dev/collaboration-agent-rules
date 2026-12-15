@@ -2,31 +2,23 @@
 
 <strong style="font-size: 30px">Collaboration Agent Rules</strong>
 
-<div style="display: flex; justify-content: center; gap: 5px;">
-
-<div>
-
-[![herdr](https://img.shields.io/badge/herdr-repo-black?logo=github)](https://github.com/herdrdev/herdr/releases)
-</div>
-
-<div>
-
-[![claude code](https://img.shields.io/badge/claude_code-ai-black?logo=claudecode)](https://claude.com/ko/product/claude-code)
-</div>
-
-<div>
-
-[![codex](https://img.shields.io/badge/codex-ai-black?logo=)](https://chatgpt.com)
-</div>
-
-<div>
-
-[![github copilot](https://img.shields.io/badge/github_copilot-ai-black?logo=githubcopilot)](https://github.com/features/copilot?locale=ko-kr)
-</div>
+<p>
+  <a href="https://github.com/herdrdev/herdr/releases">
+    <img src="https://img.shields.io/badge/herdr-repo-black?logo=github" alt="herdr">
+  </a>&nbsp;
+  <a href="https://claude.com/ko/product/claude-code">
+    <img src="https://shields.io/badge/claude_code-ai-black?logo=claudecode" alt="claude code">
+  </a>&nbsp;
+  <a href="https://chatgpt.com">
+    <img src="https://shields.io/badge/codex-ai-black" alt="codex">
+  </a>&nbsp;
+  <a href="https://github.com/features/copilot?locale=ko-kr">
+    <img src="https://img.shields.io/badge/github_copilot-ai-black?logo=githubcopilot" alt="github copilot">
+  </a>
+</p>
 
 </div>
 
-</div>
 
 **Herdr CLI를 사용하여 AI Collaboration 및 Orchestration 역할을 수행하게 하는 규칙파일 모음**
 
