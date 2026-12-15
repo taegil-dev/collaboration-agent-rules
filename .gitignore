@@ -1,0 +1,4 @@
+.agents/sessions/*
+.agents/cache/
+.agents/logs/
+.agents/tmp/

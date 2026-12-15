@@ -1,10 +1,22 @@
 # Collaboration Agent Rules
 
-**Herdr CLI를 사용하여 AI Collabolation 및 Orchestration 역할을 수행하게 하는 규칙파일 모음**
+**Herdr CLI를 사용하여 AI Collaboration 및 Orchestration 역할을 수행하게 하는 규칙파일 모음**
 
 ## 설치
 
-ZIP을 프로젝트 루트에 풀기 전 기존 AGENTS.md, CLAUDE.md, .agents를 백업하고 규칙을 병합한다. CLAUDE.md는 AGENTS.md를 import한다. Codex/Copilot은 AGENTS.md를 사용하도록 설치 버전의 규칙 로딩을 확인한다.
+프로젝트 루트에 설치 전 기존 AGENTS.md, CLAUDE.md, .agents를 백업하고 규칙을 병합한다. CLAUDE.md는 AGENTS.md를 import한다. Codex/Copilot은 AGENTS.md를 사용하도록 설치 버전의 규칙 로딩을 확인한다.
+
+**WINDOWS**
+
+``` powershell
+powershell -c "irm https://raw.githubusercontent.com/USERNAME/collaboration-agent-rules/main/install.ps1 | iex"
+```
+
+**LINUX / WSL / macOS**
+
+``` Bash
+curl -fsSL https://raw.githubusercontent.com/USERNAME/collaboration-agent-rules/main/install.sh | bash
+```
 
 ## 실행
 
