@@ -7,10 +7,9 @@
 [![codex](https://img.shields.io/badge/codex-ai-black?logo=)](https://chatgpt.com)
 [![github copilot](https://img.shields.io/badge/github_copilot-ai-black?logo=githubcopilot)](https://github.com/features/copilot?locale=ko-kr)
 
-</div>
-
-
 **Herdr CLI를 사용하여 AI Collaboration 및 Orchestration 역할을 수행하게 하는 규칙파일 모음**
+
+</div>
 
 ## 설치
 
