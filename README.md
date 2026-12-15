@@ -1,6 +1,24 @@
 <div align="center">
 
-<strong style="font-size: 30px">Collaboration Agent Rules</strong>
+<svg width="450" height="50" viewBox="0 0 450 50" xmlns="http://w3.org">
+  <style>
+    .title-text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 30px;
+      font-weight: 700;
+      fill: #1f2328; /* 라이트모드 기본 텍스트 색상 */
+    }
+    @media (prefers-color-scheme: dark) {
+      .title-text {
+        fill: #f0f6fc; /* 다크모드 기본 텍스트 색상 */
+      }
+    }
+  </style>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" class="title-text">
+    Collaboration Agent Rules
+  </text>
+</svg>
+
 
 <p>
   <a href="https://github.com/herdrdev/herdr/releases">
