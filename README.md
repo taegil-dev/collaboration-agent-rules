@@ -2,10 +2,16 @@
 
 # Collaboration Agent Rules
 
+<sub>Terminal Multiplexer</sub>
+
 [![herdr](https://img.shields.io/badge/herdr-repo-black?logo=github)](https://github.com/herdrdev/herdr/releases)
-[![claude code](https://img.shields.io/badge/claude_code-ai-black?logo=claudecode)](https://claude.com/ko/product/claude-code)
-[![codex](https://img.shields.io/badge/codex-ai-black?logo=)](https://chatgpt.com)
-[![github copilot](https://img.shields.io/badge/github_copilot-ai-black?logo=githubcopilot)](https://github.com/features/copilot?locale=ko-kr)
+
+<sub>Recommended AI Agents</sub>
+
+[![Claude Code](https://img.shields.io/badge/Claude_Code-ai-black?logo=claudecode)](https://claude.com/ko/product/claude-code)
+[![Codex](https://img.shields.io/badge/Codex-ai-black?logo=)](https://chatgpt.com)
+[![Github Copilot](https://img.shields.io/badge/Github_Copilot-ai-black?logo=githubcopilot)](https://github.com/features/copilot?locale=ko-kr)
+[![Antigravity](https://img.shields.io/badge/Antigravity-ai-black?logo=googlegemini)](https://gemini.google.com/)
 
 **Herdr CLI를 사용하여 AI Collaboration 및 Orchestration 역할을 수행하게 하는 규칙파일 모음**
 
